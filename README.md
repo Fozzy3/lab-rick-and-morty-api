@@ -1,34 +1,47 @@
-  
-# Api_Rick-And-Morthy
+<p align="center"><img src="docs/assets/banner.svg" width="100%" alt="Rick and Morty API: Character cards from the public Rick and Morty API"></p>
 
-This project is build like a practice of WebPack, Sass and React, using the Rick and Morty API.
-Shows the characters from the show with some extra information.
+A practice project from June 2021 to learn Webpack, Sass and React. It reads the public [Rick and Morty API](https://rickandmortyapi.com/) and shows the show's characters as cards with a little extra information. Made by Carlos Mora.
 
-The deploy can be seen here: https://api-rickandmorthy.netlify.app/
+> **Status:** finished in 2021. Kept as an archive; not maintained.
 
-Using NPM
+**Live:** https://api-rickandmorthy.netlify.app/ (still online in December 2026)
 
-~~~
-$ npm install
-~~~
+<p align="center"><img src="docs/assets/screenshot.jpg" width="85%" alt="Character cards for Rick Sanchez, Morty Smith, Summer Smith and others"></p>
 
-Open un developer server
+## What it does
 
-~~~
-$ npm run dev
-~~~
+- Fetches the first page of characters from `rickandmortyapi.com/api/character` when the page loads.
+- Shows each character as a card with picture, name, species and last known location.
+- Uses a custom font and a background image in the header, styled with Sass and CSS.
 
-Also, you can deploy the web for production mode and create all the necessary code in the new folder named 'dist'
+## Stack
 
-Create de dist folder for production
-~~~
-$ npm run build
-~~~
+React 17 · Webpack 5 · Babel · Sass. Deployed on Netlify.
 
-Once your server has started, go to this url http://localhost:8080/ and you will see the website running on a Development Server:
+## Run it
 
-![Web of rick and morty][img1]
+Untested since 2021.
 
+```bash
+npm install
+npm run dev     # dev server, http://localhost:8080/
+npm run build   # production build into dist/
+```
 
+## Structure
 
-[img1]: https://imgur.com/Ynkpsxe.jpg
+```
+src/
+  App.js               page layout
+  components/          Header and Characters (the API call and cards)
+  main.sass            card styles
+  fonts/, images/      custom font and header background
+public/index.html      HTML template
+webpack.config.js      loaders for Babel, Sass, fonts and images
+dist/                  a committed production build
+node_modules/          committed by mistake in 2021
+```
+
+## Credits
+
+Carlos Mora.
